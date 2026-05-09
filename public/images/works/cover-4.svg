@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#fafafa"/>
+  <rect x="140" y="180" width="1320" height="640" rx="40" stroke="#e5e5e5" stroke-width="3" fill="#ffffff"/>
+  <rect x="220" y="280" width="760" height="24" rx="8" fill="#e5e5e5"/>
+  <rect x="220" y="340" width="620" height="24" rx="8" fill="#f4f4f5"/>
+  <rect x="220" y="400" width="700" height="24" rx="8" fill="#f4f4f5"/>
+  <text x="120" y="140" fill="#52525b" font-family="system-ui, sans-serif" font-size="28" letter-spacing="0.2em">COVER · 04</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#f4f4f5"/>
+  <path d="M0 720 C400 560 520 880 980 640 C1320 460 1480 540 1600 420 V1000 H0 Z" fill="url(#g3)" opacity="0.55"/>
+  <defs>
+    <linearGradient id="g3" x1="0" y1="600" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#94a3b8"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <text x="120" y="180" fill="#52525b" font-family="system-ui, sans-serif" font-size="28" letter-spacing="0.2em">COVER · 03</text>
+</svg>
