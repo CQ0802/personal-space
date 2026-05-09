@@ -1,4 +1,4 @@
-# 自媒体博主个人品牌站
+# Eddie Chen 的个人主页
 
 基于 **Next.js（App Router）+ TypeScript + Tailwind CSS** 的单页滚动网站：极简、留白、内容主导，展示个人定位、内容方向、作品区（可为占位）、联系方式。支持 **英文 / 中文** 静态文案切换（`localStorage` 记忆选择）。
 
